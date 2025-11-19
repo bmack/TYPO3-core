@@ -1,0 +1,28 @@
+{
+  "license": "GPL-2.0-or-later",
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../../typo3/sysext/*",
+      "options": {
+        "symlink": true
+      }
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "typo3/cms-core": "@dev",
+    "typo3/cms-backend": "@dev",
+    "typo3/cms-frontend": "@dev",
+    "typo3/cms-extbase": "@dev",
+    "typo3/cms-fluid": "@dev",
+    "typo3/cms-install": "@dev"
+  },
+  "config": {
+    "allow-plugins": {
+      "typo3/class-alias-loader": true,
+      "typo3/cms-composer-installers": true
+    },
+    "sort-packages": true
+  }
+}
